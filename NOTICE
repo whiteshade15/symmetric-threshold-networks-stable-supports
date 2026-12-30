@@ -1,0 +1,5 @@
+Stable supports of small symmetric threshold-linear networks
+Copyright 2026 Cyrus White (whiteshade15)
+
+No third-party code or data is included. The Lean files depend on Mathlib (Apache License 2.0), which is downloaded at build time.
+The proof and programs were produced with an AI assistant (Claude, by Anthropic).

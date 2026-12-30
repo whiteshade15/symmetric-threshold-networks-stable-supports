@@ -1,0 +1,10 @@
+n=3: 9 classes of antichains (19 labelled), empty one included; 7 realizable (15 labelled), 5 of them by a bounded network (11 labelled); 2 impossible
+      first rule that applies: R1: 1, R3: 1
+      largest number of supports: 3
+n=4: 29 classes of antichains (167 labelled), empty one included; 18 realizable (109 labelled), 15 of them by a bounded network (98 labelled); 11 impossible
+      first rule that applies: R1: 7, R2: 3, R3: 1
+      largest number of supports: 4
+n=5: 209 classes of antichains (7580 labelled), empty one included; 60 realizable (1817 labelled), 56 of them by a bounded network (1791 labelled); 149 impossible
+      first rule that applies: R1: 79, R2: 65, R3: 1, R4 {12,134,135,245}: 1, R5 {123,124,125,345}: 1, R6 {123,124,125,1345}: 1, R7 {12,134,135,2345}: 1
+      largest number of supports: 6
+OK
